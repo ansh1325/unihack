@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.agents/
+venv/
+env/
+.env
+.DS_Store
+*.pptx
+!UniHack_Prototype_Submission.pptx
+![EXT] UniHack-Protoype Template .pptx
