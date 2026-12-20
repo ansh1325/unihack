@@ -79,8 +79,7 @@ This repository contains the source code for the **AI-Powered Product Intelligen
 
 ---
 
-## 🚀 Live Deployment
+## 📦 Prototype Packaging & Submission Assets
 
-The working prototype is deployed and accessible at:  
-👉 **[Streamlit Cloud Prototype Link](https://unihack-product-intelligence.streamlit.app/)**  
-*(Note: A Gemini API Key can be securely pasted into the sidebar to run the AI features, or it will automatically fall back to local rule-based heuristics.)*
+- **Streamlit UI (`app.py`)** + **Deterministic/Gemini Enrichment Pipeline (`enrichment_pipeline.py`)** + **`Dockerfile`** + **Unified `252`-column export template (`Unihack_ Expected Output - Delivery Format.csv`)**.
+*(Note: Originally submitted to Streamlit Community Cloud during the UniHack competition; run locally or via `docker build` above.)*
